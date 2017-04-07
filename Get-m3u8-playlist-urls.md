@@ -12,7 +12,7 @@ def loadM3u8(m3u8url):
         videoUrls = load_m3u8(m3u8url)
     except Exception as e:
         # print('load_m3u8 {}'.format(e))
-        return {'reason': 'load_m3u8 {}'.format(e)}  # 到此结束，不再往下执行
+        return {'reason': 'load_m3u8 {}'.format(e)} 
     else:
         return {'videoUrls': videoUrls}
 ```
