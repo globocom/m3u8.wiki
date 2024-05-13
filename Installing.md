@@ -1,4 +1,4 @@
-## Installing m3u8 
+## pip
 
 m3u8 is available on PyPI:
 
