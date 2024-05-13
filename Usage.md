@@ -1,6 +1,8 @@
 The most frequently usage for you to use this m3u8 module is perhaps you want to get the playlist URLs, here is the fast way, for example 
 
-```
+```python
+import m3u8
+
 def loadM3u8(m3u8url):
     def load_m3u8(url):
         urls = []
