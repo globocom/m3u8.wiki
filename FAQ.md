@@ -282,3 +282,30 @@ p = m3u8.M3U8("playlist content", strict=True)
 ```
 
 When `strict=True` is used, the content of the playlist is validated. If any errors are found, an exception will be raised, and a human-readable message will describe the error.
+
+## How to merge multiple playlists:
+
+Use the snippet below to append one playlist to another. Keep in mind that this is just an example, and each scenario may require its own adjustments.
+
+```python
+import m3u8
+
+# Read in the playlists
+# playlist_1_text = m3u8.load('http://videoserver.com/playlist_1.m3u8')
+# playlist_2_text = m3u8.load('http://videoserver.com/playlist_2.m3u8')
+
+# Split them into lines
+playlist_1_lines = playlist_1_text.splitlines()
+playlist_2_lines = playlist_2_text.splitlines()
+
+# Take the lines from playlist 1, then add in any non-duplicates from playlist 2
+line_set = set(playlist_1_lines)
+combined_lines = playlist_1_lines + [x for x in playlist_2_lines if x not in line_set]
+playlist_combined_text = '\n'.join(combined_lines)
+
+# Parse the combined lines to put the media tags back at the top
+combined_playlist = m3u8.loads(playlist_combined_text)
+combined_playlist_text = combined_playlist.dumps()
+print(combined_playlist_text)
+```
+
