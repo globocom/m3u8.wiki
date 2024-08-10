@@ -283,7 +283,7 @@ p = m3u8.M3U8("playlist content", strict=True)
 
 When `strict=True` is used, the content of the playlist is validated. If any errors are found, an exception will be raised, and a human-readable message will describe the error.
 
-## How to merge multiple playlists:
+## How to merge multiple playlists?
 
 Use the snippet below to append one playlist to another. Keep in mind that this is just an example, and each scenario may require its own adjustments.
 
