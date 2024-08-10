@@ -12,10 +12,10 @@ def get_segments(m3u8_url):
         return urls
 
     try:
-        videoUrls = load_m3u8(m3u8_url)
+        video_urls = load_m3u8(m3u8_url)
     except Exception as e:
         # print('load_m3u8 {}'.format(e))
         return {'reason': 'load_m3u8 {}'.format(e)} 
     else:
-        return {'videoUrls': videoUrls}
+        return {'video_urls': video_urls}
 ```
