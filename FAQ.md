@@ -292,7 +292,7 @@ output location.
 A single output file is created. This works because MPEG Transport Stream files
 can be concatenated.
 
-```
+```python
 from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
 from sys import argv
